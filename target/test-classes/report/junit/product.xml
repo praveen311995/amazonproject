@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="1" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="1" time="4.119201">
+    <testcase classname="user searches product in amazon" name="User search the product with correct credentials" time="4.119201">
+        <failure message="java.lang.IndexOutOfBoundsException: Index 4 out of bounds for length 3&#13;&#10;&#9;at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)&#13;&#10;&#9;at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)&#13;&#10;&#9;at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)&#13;&#10;&#9;at java.base/java.util.Objects.checkIndex(Objects.java:385)&#13;&#10;&#9;at java.base/java.util.ArrayList.get(ArrayList.java:427)&#13;&#10;&#9;at java.base/java.util.Collections$UnmodifiableList.get(Collections.java:1501)&#13;&#10;&#9;at org.stepdef.StepDefinition.user_searches_the_products_and_clicks_the_product(StepDefinition.java:100)&#13;&#10;&#9;at ✽.user searches the products and clicks the product(file:src/test/resources/feature/datatable.feature:30)&#13;&#10;"><![CDATA[Given when user launches amazon browser.....................................passed
+When user searches the products and clicks the product......................failed
+Then user closes the browser................................................skipped
+
+StackTrace:
+java.lang.IndexOutOfBoundsException: Index 4 out of bounds for length 3
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)
+	at java.base/java.util.Objects.checkIndex(Objects.java:385)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at java.base/java.util.Collections$UnmodifiableList.get(Collections.java:1501)
+	at org.stepdef.StepDefinition.user_searches_the_products_and_clicks_the_product(StepDefinition.java:100)
+	at ✽.user searches the products and clicks the product(file:src/test/resources/feature/datatable.feature:30)
+]]></failure>
+    </testcase>
+</testsuite>

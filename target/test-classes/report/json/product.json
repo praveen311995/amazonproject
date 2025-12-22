@@ -1,0 +1,122 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 3,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 3521064600,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "when user launches amazon browser",
+            "match": {
+              "location": "StepDefinition.when_user_launches_amazon_browser()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-15T05:02:18.247Z",
+        "before": [
+          {
+            "result": {
+              "duration": 29458500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.beforeTest()"
+            }
+          }
+        ],
+        "line": 28,
+        "name": "User search the product with correct credentials",
+        "description": "",
+        "id": "user-searches-product-in-amazon;user-search-the-product-with-correct-credentials",
+        "after": [
+          {
+            "result": {
+              "duration": 529000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.afterTest()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 2495856100,
+              "status": "passed"
+            },
+            "line": 30,
+            "name": "user searches the products and clicks the product",
+            "match": {
+              "location": "StepDefinition.user_searches_the_products_and_clicks_the_product(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "mobiles",
+                  "tv"
+                ]
+              },
+              {
+                "cells": [
+                  "vivo mobiles",
+                  "lg tv"
+                ]
+              },
+              {
+                "cells": [
+                  "samsung mobile",
+                  "redmi tv"
+                ]
+              },
+              {
+                "cells": [
+                  "apple mobile",
+                  "apple tv"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 283788900,
+              "status": "passed"
+            },
+            "line": 37,
+            "name": "user closes the browser",
+            "match": {
+              "location": "StepDefinition.user_closes_the_browser()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regression"
+          }
+        ]
+      }
+    ],
+    "name": "user searches product in amazon",
+    "description": "",
+    "id": "user-searches-product-in-amazon",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/feature/datatable.feature",
+    "tags": []
+  }
+]
