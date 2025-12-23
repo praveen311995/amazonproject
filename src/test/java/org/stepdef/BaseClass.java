@@ -11,6 +11,7 @@ public class BaseClass {
 	public static void browserLaunch() {
 		
 		driver=new ChromeDriver();
+		System.out.println("2nd update");
 		
 
 	}
